@@ -1,0 +1,196 @@
+---
+import Cliniko360Layout from '../layouts/Cliniko360Layout.astro';
+---
+
+<Cliniko360Layout title="Cliniko360 - All-in-One CRM for Private Clinics">
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Cliniko360</div>
+                <a href="#signup" class="cta-header">Join Waitlist</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>One Platform for Every Private Clinic</h1>
+            <p>Stop juggling 5+ systems. Manage bookings, patient records, invoicing, and reminders in one powerful CRM built for UK private healthcare.</p>
+            <div class="cta-buttons">
+                <a href="#signup" class="btn-primary">Join Early Access - Get 40% Off</a>
+                <a href="#features" class="btn-secondary">See How It Works</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-strip">
+        <div class="container">
+            <p>🚀 Launching Q1 2026 • Early Adopter Pilots Opening Soon</p>
+        </div>
+    </div>
+
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Private Clinics Choose Cliniko360</h2>
+            <p class="section-subtitle">Designed specifically for physiotherapy, dental, podiatry, osteopathy, and chiropractic practices across the UK.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⏱️</div>
+                    <h3>Save 10+ Hours Weekly</h3>
+                    <p>Automated reminders, online booking, and smart scheduling eliminate manual admin work.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Reduce No-Shows by 60%</h3>
+                    <p>SMS and email reminders with automated recall lists keep your appointment book full.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>GDPR Compliant & Secure</h3>
+                    <p>UK-hosted data with audit trails, role-based access, and encrypted patient records.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Everything You Need in One Platform</h2>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h4>📅 Smart Booking & Calendar</h4>
+                    <p>Online booking widget, Google/Outlook sync, multi-clinician scheduling</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📋 Clinical Notes & Templates</h4>
+                    <p>SOAP templates, custom forms, secure document storage with audit trails</p>
+                </div>
+                <div class="feature-item">
+                    <h4>💳 Invoicing & Payments</h4>
+                    <p>Stripe integration, automated invoicing, payment tracking, basic insurance flows</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📱 Automated Reminders</h4>
+                    <p>SMS and email appointment reminders, recall lists, patient messaging</p>
+                </div>
+                <div class="feature-item">
+                    <h4>👥 Patient Portal</h4>
+                    <p>Secure login, document access, online booking, treatment history</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📊 Practice Analytics</h4>
+                    <p>Revenue tracking, appointment metrics, clinician performance, retention insights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Get Started in 3 Simple Steps</h2>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Sign Up & Setup</h3>
+                    <p>Create your clinic profile in under 10 minutes. Add services, clinicians, and availability.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Import & Connect</h3>
+                    <p>Migrate patient data, sync calendars, and set up your booking page.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Start Booking</h3>
+                    <p>Launch your new system. Automated reminders and streamlined workflows from day one.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="signup">
+        <div class="container">
+            <h2>Join the Pilot Programme</h2>
+            <p>Be among the first 20 clinics to shape Cliniko360. Get lifetime early adopter pricing.</p>
+            
+            <div class="signup-form">
+                <form name="cliniko360-signup" method="POST" netlify netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="cliniko360-signup" />
+                    <p style="display: none;">
+                        <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                    </p>
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="clinic">Clinic Name *</label>
+                        <input type="text" id="clinic" name="clinic" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="type">Clinic Type *</label>
+                        <select id="type" name="type" required>
+                            <option value="">Select your specialty</option>
+                            <option value="physio">Physiotherapy</option>
+                            <option value="dental">Dental</option>
+                            <option value="podiatry">Podiatry</option>
+                            <option value="osteo">Osteopathy</option>
+                            <option value="chiro">Chiropractic</option>
+                            <option value="cosmetic">Cosmetic/Aesthetics</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="size">Clinic Size *</label>
+                        <select id="size" name="size" required>
+                            <option value="">Select size</option>
+                            <option value="solo">Solo practitioner</option>
+                            <option value="small">2-5 clinicians</option>
+                            <option value="medium">6-20 clinicians</option>
+                            <option value="large">20+ clinicians</option>
+                            <option value="multi">Multi-site</option>
+                        </select>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="pilot" value="yes">
+                            I'm interested in joining the 3-month pilot programme at discounted pricing
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Join the Waitlist</button>
+                    
+                    <p style="margin-top: 20px; font-size: 14px; color: #6c757d;">
+                        By joining, you'll receive product updates and pilot invitations. View our <a href="#">Privacy Policy</a>.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cliniko360. Built in Cardiff for UK private healthcare.</p>
+            <p style="margin-top: 10px;">
+                <a href="#">Privacy Policy</a> • <a href="#">Terms</a> • <a href="mailto:hello@cliniko360.co.uk">Contact</a>
+            </p>
+        </div>
+    </footer>
+</Cliniko360Layout>
